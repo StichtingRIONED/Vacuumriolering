@@ -41,7 +41,7 @@ Roediger heeft het in de brochure over een besturingseenheid (control unit) om d
 
 *Figuur 2.3 - Voorbeeld van een bufferput in Gemeente Molenlanden*
 
-Middels vacuümleidingen wordt het afvalwater van de bufferput naar het centrale vacuümstation getransporteerd. Alle onderzochte fabrikanten hanteren hier dezelfde term voor. De vroegere [NEN 3300:1996] had het over de term vacuümpompstation of een onderdrukpompstation. Meerdere bufferputten kunnen op dezelfde vacuümleiding inprikken. Vacuümleidingen worden in vlak gebied in een zaagtandprofiel gelegd, zoals getoond in (4) van Figuur 2.1. Doel van dit zaagtandprofiel is om op de laagste punten, ook wel pockets genoemd, 'proppen' afvalwater te vormen die lucht en vloeistof insluiten. Deze proppen worden door onderdruk en lucht omhoog gevoerd waarna deze verder worden afgevoerd richting de volgende pocket. 
+Middels vacuümleidingen wordt het afvalwater van de bufferput naar het centrale vacuümstation getransporteerd. Alle onderzochte fabrikanten hanteren hier dezelfde term voor. De vroegere [NEN 3300:1996] had het over de term vacuümpompstation of een onderdrukpompstation. Meerdere bufferputten kunnen op dezelfde vacuümleiding inprikken. Vacuümleidingen worden doorgaans in een zaagtandprofiel gelegd, zoals getoond in (4) van Figuur 2.1. Doel van dit zaagtandprofiel is om op de laagste punten, ook wel pockets genoemd, 'proppen' afvalwater te vormen die lucht en vloeistof insluiten. Deze proppen worden door onderdruk en lucht omhoog gevoerd waarna deze verder worden afgevoerd richting de volgende pocket. 
 
 *Tabel 2.1 - De door leveranciers gebruikte (Engelse) termen voor veel voorkomende systeemonderdelen.*
 
@@ -56,20 +56,22 @@ Middels vacuümleidingen wordt het afvalwater van de bufferput naar het centrale
 *Bij deze fabrikant gaat het alleen over de bediening van de vacuümklep
 
 Een vacuümstation, of vacuümpompstation ontvangt afvalwater van één of meerdere vacuümleidingen op een centrale plek en is voorzien van:
--Een vacuümtank waar afvalwater vanuit het leidingnetwerk in terecht komt. Flovac noemt dit een [verzameltank], Roediger een afvalwatertank en Qua-vac een vacuümtank. De [NEN 3300:1996] had het over een vacuümopslagtank of een onderdrukopslagtank
--Vacuümpompen om onderdruk te creëren
--Pompen die met overdruk afvalwater vanaf het vacuümstation naar de benedenstroomse riolering of zuiveringsinstallatie te pompen
--Een luchtafscheider om te voorkomen dat vocht uit de vacuümtank in de vacuümpompen belandt
--Een geurfilter om onaangename geuren van de afgezogen lucht af te vangen.
+
+- Een vacuümtank waar afvalwater vanuit het leidingnetwerk in terecht komt. Flovac noemt dit een [verzameltank], Roediger een afvalwatertank en Qua-vac een vacuümtank. De [NEN 3300:1996] had het over een vacuümopslagtank of een onderdrukopslagtank
+- Vacuümpompen om onderdruk te creëren
+- Pompen die met overdruk afvalwater vanaf het vacuümstation naar de benedenstroomse riolering of zuiveringsinstallatie te pompen
+- Een waterafscheider om te voorkomen dat vocht uit de vacuümtank in de vacuümpompen belandt
+- Een geurfilter om onaangename geuren van de afgezogen lucht af te vangen.
 
 # Bestaande concepten vacuümriolering in het GWSW
-Momenteel zijn de in Figuur 3.1 getoonde onderdelen specifiek opgenomen voor vacuümriolering in het [GWSW]. In tegenstelling tot de termen die de fabrikanten hanteren wordt in het GWSW een vacuümopslagtank als hoofdterm gehanteerd voor de bufferput (bufferput is wel opgenomen als synoniem). Ook zijn onderdelen van een vacuümpompstation zoals een luchtafscheider, vacuümpomp, geurfilter, etc. niet gedefinieerd.
+Momenteel zijn de in Figuur 3.1 getoonde onderdelen specifiek opgenomen voor vacuümriolering in het [GWSW]. In tegenstelling tot de termen die de fabrikanten hanteren wordt in het GWSW een vacuümopslagtank als hoofdterm gehanteerd voor de bufferput (bufferput is wel opgenomen als synoniem). Ook zijn onderdelen van een vacuümpompstation zoals een waterafscheider, vacuümpomp, geurfilter, etc. niet gedefinieerd.
 
 <img src="media/GWSW_huidig.png" style="width:80%;height:80%" />
 
 *Figuur 3.1 - Bestaande concepten vacuümriolering in het [GWSW]*
 
 Andere aandachtspunten zijn:
+
 - Een [vacuümleiding] zou geen ontluchter moeten kunnen hebben. Het toepassen van beluchters is in sommige gevallen wel denkbaar
 - Een [Vacuümpompstation] is geen deel van een persleidingstelsel
 
@@ -85,10 +87,11 @@ Figuur 4.1 geeft een overzicht van de voorgestelde aanpassingen voor de fysieke 
 **Vacuümleiding** bevat al de kenmerken van een generieke rioolleiding zoals begindatum, diameter, lengte, materiaal, wanddikte, etc. Vanuit Gemeente Almere bestaat de wens om locatie en hoogte van pockets expliciet in datasets op te nemen. Dit kan middels een apart onderdeel ‘pockets’ wat voorzien is van een puntoriëntatie en opvoerhoogte als kenmerk. Ook is het mogelijk om in- en uitgaande b.o.b.'s als kenmerk van de vacuümleiding zelf toe te kennen. Een vacuümleiding kan worden voorzien van een signaleringskabel voor nauwkeurige locatiedetectie
 
 Een **vacuümpompstation** of een onderdrukpompstation volgens de NEN 3300:1996 bevat de volgende onderdelen die optioneel beschreven kunnen worden:
+
 - Vacuümopslagtank (onderdrukopslagtank): een opslagruimte voor het afvalwater dat via een vacuümleiding wordt aangevoerd en waarin onderdruk in stand wordt gehouden. Kathodische bescherming en bergend vermogen dienen nog als kenmerk toegevoegd te worden.
 - Vacuümpomp: Een pomp die onderdruk creëert waardoor de vloeistof wordt verplaatst.
 - Pomp: Een pomp waarbij het verzamelde afvalwater middels overdruk richting het benedenstroomse riool of de zuiveringsinstallatie wordt verpompt. Reeds beschreven in het GWSW maar nog geen onderdeel van een vacuümpompstation. Als synoniem kan perspomp worden toegevoegd.
-- Luchtafscheider: Toestel bestemd voor de behandeling van luchthoudend afvalwater, waarbij lucht door het verschil in dichtheid tussen lucht en water uit afvalwater wordt verwijderd.
+- Waterafscheider: Toestel bestemd om de aangezogen vochtige lucht te scheiden van water voordat het door de vacuümpomp gaat.
 - Stankfilter: Reeds beschreven in het GWSW, met geurfilter als synoniem. Een stankfilter is nog niet erkend als onderdeel van een vacuümpompstation.
 
 Middels een **drukleiding** wordt het verzamelde water in het vacuümpompstation verder afgevoerd.
